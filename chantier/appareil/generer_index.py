@@ -784,6 +784,14 @@ ARTEFACTS = [
     ('controle_digestion_pages', 'appareil/controle_digestion_pages.py',
      'appareil', True, None, ['digestion paginée d’une référence externe'],
      []),
+    # Relevé mot à mot du 20261202, millésime LEGI 20261201 : LOLF 2, 34, 51 ;
+    # loi de finances pour 2012, art. 46 ; LO 111-3 à LO 111-3-18 et sept
+    # articles du code de la sécurité sociale ; extension des accords de
+    # retraite complémentaire ; agrément des accords d'assurance chômage.
+    ('releve_droit_affectations_objectifs_agrements',
+     'reference/releve_droit_affectations_objectifs_agrements.md', 'methode',
+     True, None, ['citation sourcée', 'redaction-legistique',
+                  'vecteur-mesure'], []),
     ('nomenclature_prelevements_ifrap',
      'reference/nomenclature_prelevements_ifrap.md', 'methode', True, None,
      ['contre-PLF', 'réconciliation des prélèvements'], []),

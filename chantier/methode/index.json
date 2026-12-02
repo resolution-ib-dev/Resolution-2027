@@ -3294,6 +3294,23 @@
    "famille": "outillage"
   },
   {
+   "role": "releve_droit_affectations_objectifs_agrements",
+   "chemin": "reference/releve_droit_affectations_objectifs_agrements.md",
+   "rang": "methode",
+   "coffre": true,
+   "produit_par": null,
+   "consomme_par": [
+    "citation sourcée",
+    "redaction-legistique",
+    "vecteur-mesure"
+   ],
+   "alias": [],
+   "restaurable": true,
+   "voie": "coffre",
+   "chemin_coffre": "reference/releve_droit_affectations_objectifs_agrements.md",
+   "famille": "références externes"
+  },
+  {
    "role": "nomenclature_prelevements_ifrap",
    "chemin": "reference/nomenclature_prelevements_ifrap.md",
    "rang": "methode",
@@ -28710,8 +28727,8 @@
   }
  ],
  "comptes": {
-  "artefacts": 1863,
-  "au_coffre": 1802,
+  "artefacts": 1864,
+  "au_coffre": 1803,
   "au_depot": 1333,
   "derives": 294,
   "sources": 87,

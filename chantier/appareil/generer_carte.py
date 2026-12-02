@@ -492,6 +492,7 @@ IMPLICITES = {
     'sources/Cour_RBDE_2025.pdf': 'références externes',
     'sources/Cour_RBDE_2025.txt': 'références externes',
     'appareil/controle_digestion_pages.py': 'outillage',
+    'reference/releve_droit_affectations_objectifs_agrements.md': 'références externes',
     'reference/nomenclature_prelevements_ifrap.md': 'références externes',
     'reference/sourcage_ir_dgfip.md': 'références externes',
     'referentiels/articles_ouverts_plf.tsv': 'grilles',
