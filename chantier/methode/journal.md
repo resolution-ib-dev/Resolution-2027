@@ -6348,3 +6348,15 @@ renvoie plus que par une ligne — il ne porte plus la table.
 - Tableaux déstructurés à l'extraction et graphiques sans valeurs : un chiffre tiré d'un de ces tableaux se rejoue sur le PDF avant diffusion (liste au § 10).
 - Aucun chiffre versé au référentiel des faits ; rapprochement avec le registre de calcul de l'état B non fait.
 - Empreintes non relevées.
+
+## 20261202 — jeux : doctrine et tri alignés sur la suppression
+
+## Ce qui a changé au corpus
+
+- `referentiels/REF_doctrine.json`, paramètre du taux unique de TVA : les taxes comportementales conservées sont l'alcool et le tabac, les jeux n'y figurent plus.
+- `referentiels/sort_prelevements_20261116.tsv` : le fondement des dix rangs de jeux dit que le schéma les supprime (les −0,3 de la ligne « alcool, tabac, jeux »), sur précision de l'auteure du 20261202. Règle portée par `appareil/tri_porte/tri_unique.py`.
+
+## Ce qui reste ouvert
+
+- L'écart de montant entre le schéma (0,3 Md€) et le tri (6 692,2 M€) pour les jeux, constaté le 20261116.
+- Le paramètre de la CSG du même référentiel exclut encore de sa portée « la CSG sur les revenus […] des jeux », alors que le rang 284 du tri supprime la fraction des prélèvements sociaux sur les jeux : non touché, hors mandat.
