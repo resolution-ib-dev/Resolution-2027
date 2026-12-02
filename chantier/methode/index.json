@@ -11014,6 +11014,34 @@
    "famille": "outillage"
   },
   {
+   "role": "fichier:appareil/tri_porte/graphique_fusion",
+   "chemin": "appareil/tri_porte/graphique_fusion.py",
+   "rang": "appareil",
+   "coffre": true,
+   "produit_par": null,
+   "consomme_par": [],
+   "alias": [],
+   "restaurable": true,
+   "voie": "depot",
+   "chemin_coffre": "chantier/appareil/tri_porte/graphique_fusion.py",
+   "releve": true,
+   "famille": "outillage"
+  },
+  {
+   "role": "fichier:appareil/tri_porte/graphique_fusion_images",
+   "chemin": "appareil/tri_porte/graphique_fusion_images.py",
+   "rang": "appareil",
+   "coffre": true,
+   "produit_par": null,
+   "consomme_par": [],
+   "alias": [],
+   "restaurable": true,
+   "voie": "depot",
+   "chemin_coffre": "chantier/appareil/tri_porte/graphique_fusion_images.py",
+   "releve": true,
+   "famille": "outillage"
+  },
+  {
    "role": "fichier:appareil/tri_porte/hors120",
    "chemin": "appareil/tri_porte/hors120.json",
    "rang": "appareil",
@@ -27346,6 +27374,8 @@
    "appareil/tri_porte/construire_tri.py",
    "appareil/tri_porte/dossier.py",
    "appareil/tri_porte/extraire_visas.py",
+   "appareil/tri_porte/graphique_fusion.py",
+   "appareil/tri_porte/graphique_fusion_images.py",
    "appareil/tri_porte/hors120.json",
    "appareil/tri_porte/hors120.py",
    "appareil/tri_porte/integrer_ajouts.py",
@@ -28680,9 +28710,9 @@
   }
  ],
  "comptes": {
-  "artefacts": 1861,
-  "au_coffre": 1800,
-  "au_depot": 1331,
+  "artefacts": 1863,
+  "au_coffre": 1802,
+  "au_depot": 1333,
   "derives": 294,
   "sources": 87,
   "non_restaurables": 16,

@@ -146,6 +146,8 @@ ASSIETTE = {'6': 'les revenus', '12': 'les revenus', '135': 'la propriété et l
 NATURE = {'6': 'contribution sociale', '12': 'contribution sociale'}
 QUALIF13 = ['128', '136', '171', '172', '187', '188', '189', '326', '339', '363', '382', '388', '417']
 JEUX = ['280', '281', '282', '283', '284', '285', '286', '287', '289', '290']
+FOND_MAINTENU = 'schéma : ligne maintenue à 25,3 sur 25,6'
+FOND_JEUX = 'schéma : jeux supprimés, ce sont les −0,3 de la ligne « alcool, tabac, jeux » (25,3 sur 25,6)'
 
 # poste du tableau pour les seize rangs ajoutés le 20261103, absents de la version du 20 octobre (déduit, par analogie)
 POSTE_N = {'N1': 'Taxe foncière', 'N2': 'Taxe foncière', 'N3': 'dont services de transports',
@@ -291,6 +293,11 @@ def construire():
         if n in JEUX:
             statut, regle = AUTEURE, 2
             motif = 'jeux supprimés : réponse de l’auteure du 20261116 (« oui on supprime, cf synthèse refonte »)'
+            # le fondement hérité du 3 novembre disait la ligne du schéma « maintenue » : pour les jeux c'est
+            # l'inverse. Précision de l'auteure du 20261202 : les −0,3 de la ligne « alcool, tabac, jeux »
+            # (25,3 sur 25,6) sont les jeux, que le schéma supprime.
+            assert FOND_MAINTENU in d['fondement'], n
+            d['fondement'] = d['fondement'].replace(FOND_MAINTENU, FOND_JEUX)
         # règle 5 — le septième libellé devient une mention
         mention = ''
         if d['part_conservee_2026_M']:
