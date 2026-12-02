@@ -6360,3 +6360,14 @@ renvoie plus que par une ligne — il ne porte plus la table.
 
 - L'écart de montant entre le schéma (0,3 Md€) et le tri (6 692,2 M€) pour les jeux, constaté le 20261116.
 - Le paramètre de la CSG du même référentiel exclut encore de sa portée « la CSG sur les revenus […] des jeux », alors que le rang 284 du tri supprime la fraction des prélèvements sociaux sur les jeux : non touché, hors mandat.
+
+## 20261202 — relevé de droit : affectations, opérateurs, objectifs de dépenses, conventions, agréments
+
+## Ce qui a changé au corpus
+
+- `reference/releve_droit_affectations_objectifs_agrements.md` : 41 articles relevés mot à mot au dépôt de droit (millésime LEGI 20261201), avec identifiant et date de version, sans analyse — loi organique relative aux lois de finances, art. 2, 34 et 51 ; loi de finances pour 2012, art. 46 ; code de la sécurité sociale, LO 111-3 à LO 111-3-18, L. 114-4-1, L. 161-25, L. 162-5, L. 162-14-1, L. 162-14-1-1, L. 162-15, L. 227-1, L. 921-4, L. 911-3, L. 911-4 ; code du travail, L. 5422-20 à L. 5422-25. Chaque bloc relu contre la base : 41 sur 41 identiques.
+- Constats de texte : l'article 46 de la loi de finances pour 2012 a son I abrogé, le tableau des plafonds par imposition affectée n'y figure plus ; il ne lui reste que le tableau des six agences de l'eau.
+
+## Ce qui reste ouvert
+
+- La loi de règlement du budget de 2005 n'est pas au dépôt de droit : l'article qui crée le rapport sur les opérateurs n'est pas relevé.
