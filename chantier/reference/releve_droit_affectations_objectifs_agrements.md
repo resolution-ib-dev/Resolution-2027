@@ -229,9 +229,9 @@ VI. - Le présent article entre en vigueur au 1er janvier 2012.
 
 ---
 
-## 3. Loi de règlement du budget de 2005 — introuvable
+## 3. Loi n° 2006-888 du 19 juillet 2006 portant règlement définitif du budget de 2005 — article introuvable
 
-**La loi portant règlement définitif du budget de 2005 n'est pas au dépôt de droit** : aucune loi de règlement n'y figure. L'article qui crée le rapport annexé sur les opérateurs de l'État n'est donc pas relevé. Rien n'est cité de mémoire.
+La loi est au dépôt de droit depuis le 20261202. **L'article qui crée le rapport annexé sur les opérateurs de l'État n'y est pas.** Comptes mécaniques : la base porte 13 articles de cette loi, numérotés 1 à 13, tous à l'état `VIGUEUR` ; aucun article 14 ni au-delà, à aucune version ; 0 article sur 13 porte le mot « opérateur ». L'extrait du dépôt ne garde pas les versions closes avant le 2025-01-01 : un article abrogé plus tôt n'y figure pas. Rien n'est cité de mémoire.
 
 ---
 
@@ -870,8 +870,125 @@ Lorsqu'aucun accord remplissant les conditions du second alinéa de l'article L.
 
 ---
 
+## 8. Loi n° 2026-103 du 19 février 2026 de finances pour 2026, article 135
+
+Un seul article porte les deux objets demandés : son I présente la liste des impositions affectées à des tiers, son IX modifie l'article 46 de la loi n° 2011-1977. Critère de repérage, mécanique : seul article de la loi dont le texte porte « non plafonnée » ; son IX nomme l'article 46.
+
+### Article 135, texte hors tableau — loi n° 2026-103 du 19 février 2026
+
+- Identifiant Légifrance : `LEGIARTI000053511577`
+- Version applicable depuis le 2026-02-21 ; terme : sans terme
+- État dans la base LEGI : VIGUEUR
+- Division : PREMIÈRE PARTIE : CONDITIONS GÉNÉRALES DE L'ÉQUILIBRE FINANCIER > Titre IER : DISPOSITIONS RELATIVES AUX RESSOURCES > II. - RESSOURCES AFFECTÉES > B. - Impositions et autres ressources affectées à des tiers
+
+```text
+I. - Le produit des impositions de toutes natures mentionnées à la colonne B du tableau ci-après et dont le rendement prévisionnel est mentionné à la colonne E est affecté aux bénéficiaires suivants, autres que les collectivités territoriales, leurs établissements publics, les organismes de sécurité sociale et les organismes du secteur public de la communication audiovisuelle, le cas échéant, dans la limite du plafond au titre de 2026 prévu à la colonne F :
+[tableau retiré du relevé : voir les comptes ci-dessous]
+(*) Le rendement prévisionnel est inscrit à titre indicatif.
+II. - A modifié les dispositions suivantes :
+- LOI n°2022-1726 du 30 décembre 2022
+Art. 115
+III. - A modifié les dispositions suivantes :
+- Code de la sécurité sociale.
+Art. L137-24
+IV. - A modifié les dispositions suivantes :
+- Code général des impôts, CGI.
+Art. 1604
+V. - A modifié les dispositions suivantes :
+- Loi n°78-654 du 22 juin 1978
+Art. 5-1
+B. - A modifié les dispositions suivantes :
+- Code de la recherche
+Art. L521-8-1
+C. - A modifié les dispositions suivantes :
+- Code de la recherche
+Art. L521-8-3
+D. - A modifié les dispositions suivantes :
+- Code des impositions sur les biens et services
+Art. L471-58
+VI. - A. - A modifié les dispositions suivantes :
+- Code général des impôtsArt. 1600
+B. - A modifié les dispositions suivantes :
+- Code de commerce
+Art. L711-16
+VII. - A modifié les dispositions suivantes :
+- LOI n° 2017-1837 du 30 décembre 2017
+Art. 135
+VIII. - A. - A modifié les dispositions suivantes :
+- LOI n°2025-127 du 14 février 2025 Art. 125
+B. - A modifié les dispositions suivantes :
+- Code de l'environnement
+Art. L213-10
+C. - A modifié les dispositions suivantes :
+- LOI n°2025-127 du 14 février 2025
+Art. 125
+IX. - A modifié les dispositions suivantes :
+- LOI n° 2011-1977 du 28 décembre 2011
+Art. 46
+X. - A modifié les dispositions suivantes :
+- Loi n° 2005-1719 du 30 décembre 2005
+Art. 46
+XI. - Il est opéré en 2026 un prélèvement de 50 millions d'euros sur les ressources du Centre national du cinéma et de l'image animée mentionné à l'article L. 111-1 du code du cinéma et de l'image animée. En l'absence de versement spontané avant le 1er juin 2026, le ministre chargé du budget émet un titre de perception, recouvré comme en matière de créances de l'Etat étrangères à l'impôt et au domaine.
+XII. - A. - A modifié les dispositions suivantes :
+- Code des assurances
+Art. L422-1
+A modifié les dispositions suivantes :
+- Code des assurances
+Art. L422-6
+B. - Le présent XII entre en vigueur le 1er janvier 2027.
+XIII. - A modifié les dispositions suivantes :
+- Code du travail
+Art. L6241-1
+XIV. - Le produit du tarif de base de la taxe sur les installations nucléaires de base relevant du secteur énergétique et assimilées est reversé au Commissariat à l'énergie atomique et aux énergies alternatives mentionné à l'article L. 332-1 du code de la recherche, dans la limite d'un plafond fixé par la loi de finances.
+XV. - A modifié les dispositions suivantes :
+- Code des impositions sur les biens et services
+Art. L425-20
+XVI. - A modifié les dispositions suivantes :
+- Code de la recherche
+Art. L332-4
+XVII. - A modifié les dispositions suivantes :
+- Code des impositions sur les biens et servicesArt. L312-107
+XVIII. - A modifié les dispositions suivantes :
+- LOI n° 2017-1837 du 30 décembre 2017
+Art. 137
+XIX. - A modifié les dispositions suivantes :
+- Code forestier (nouveau)
+Art. L341-6
+XX. - La perte de recettes pour l'Etat résultant de la suppression du plafonnement de l'affectation de la redevance hydraulique à Voies navigables de France est compensée, à due concurrence, par la création d'une taxe additionnelle à l'accise sur les tabacs prévue au chapitre IV du titre Ier du livre III du code des impositions sur les biens et services.
+```
+
+**Tableau du I, comptes mécaniques.** Colonnes : A, impositions ou ressources affectées (références juridiques) ; B, intitulé ; C, bénéficiaire actuel ; D, nouveau bénéficiaire éventuel ; E, rendement prévisionnel en 2026 ; F, plafond d'affectation 2026. Montants en euros.
+
+| | lignes | total de la colonne E, rendement prévisionnel 2026 | total de la colonne F, plafonds |
+|---|---|---|---|
+| ensemble du tableau | 135 | 63 587 984 116 | |
+| colonne F « Non plafonnée » | 58 | 29 460 060 858 | |
+| colonne F « Non plafonné », au masculin | 2 | 697 227 569 | |
+| colonne F chiffrée | 75 | 33 430 695 689 | 22 350 430 957 |
+
+Ligne(s) au masculin : n° 92 (Prélèvement sur les contrats d'assurance de biens), n° 95 (Droit affecté au fonds d'indemnisation de la profession d'avoués près les cours d'appel). Ligne(s) portant une cellule de moins que les autres dans la base : n° 118. Le texte dit du rendement prévisionnel qu'il « est inscrit à titre indicatif ».
+
+### Tableau réécrit en entier ou modifié ligne à ligne — constats de texte
+
+**Le texte de la modification n'est pas dans la base.** Au IX de l'article 135, la base LEGI porte la mention « A modifié les dispositions suivantes : - LOI n° 2011-1977 du 28 décembre 2011 Art. 46 » à la place des dispositions modificatives. La forme de la modification se lit donc en comparant les deux versions de l'article 46.
+
+**Le tableau des plafonds n'est plus à l'article 46.** Son I se lit « (Abrogé) » dans la version précédente, `LEGIARTI000051220230` (du 2025-02-16 au 2026-02-21), comme dans la version en vigueur, `LEGIARTI000053564394`. **La liste et les plafonds sont écrits en entier au tableau du I de l'article 135 de la loi de finances pour 2026** : 135 lignes, une colonne de plafond.
+
+**À l'article 46, seul le tableau des agences de l'eau change, cellule par cellule.** Comparaison mécanique des deux versions, espaces autour des tirets de numérotation neutralisées : 6 lignes diffèrent, toutes dans la colonne B de ce tableau.
+
+| A. - Personne affectataire | version close le 2026-02-21 | version en vigueur |
+|---|---|---|
+| Agence de l'eau Adour-Garonne | 14,5 % | 15,2 % |
+| Agence de l'eau Artois-Picardie | 7 % | 6,7 % |
+| Agence de l'eau Loire-Bretagne | 17,50 % | 17,5 % |
+| Agence de l'eau Rhin-Meuse | 7,5 % | 7,6 % |
+| Agence de l'eau Rhône-Méditerranée-Corse | 25 % | 25,2 % |
+| Agence de l'eau Seine-Normandie | 28,5 % | 27,8 % |
+
+---
+
 ## Compte du relevé
 
-41 blocs d'article relevés ; 1 texte introuvable au dépôt (§ 3).
+42 blocs d'article relevés ; 1 article introuvable au dépôt (§ 3).
 
-**Contrôle**, joué le 20261202 : les 41 blocs, relus dans ce fichier puis comparés à la base, sont identiques à l’octet (texte, identifiant, date de version, état), et chaque version est applicable ce jour.
+**Contrôle**, joué le 20261202 : les 42 blocs, relus dans ce fichier puis comparés à la base, sont identiques à l’octet (texte, identifiant, date de version, état), et chaque version est applicable ce jour. Pour les deux blocs « hors tableau », le texte avant et après le tableau est identique à la base.

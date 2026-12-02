@@ -6371,3 +6371,16 @@ renvoie plus que par une ligne — il ne porte plus la table.
 ## Ce qui reste ouvert
 
 - La loi de règlement du budget de 2005 n'est pas au dépôt de droit : l'article qui crée le rapport sur les opérateurs n'est pas relevé.
+
+## 20261202 — relevé de droit complété : loi de finances pour 2026, article 135 ; loi de règlement de 2005
+
+## Ce qui a changé au corpus
+
+- Dépôt de droit : la loi n° 2006-888 du 19 juillet 2006 (règlement du budget de 2005) et la loi n° 2026-103 du 19 février 2026 (finances pour 2026) y sont, extraction n° 49.
+- `reference/releve_droit_affectations_objectifs_agrements.md`, § 8 : l'article 135 de la loi de finances pour 2026 relevé hors tableau. Son I porte la liste des impositions affectées à des tiers — 135 lignes, dont 58 « Non plafonnée » pour 29 460 060 858 € de rendement prévisionnel, 2 « Non plafonné » au masculin pour 697 227 569 €, 75 plafonnées. Son IX modifie l'article 46 de la loi n° 2011-1977.
+- Constat de texte : le tableau des plafonds n'est plus à l'article 46, il est écrit en entier à l'article 135 de la loi de finances de l'année ; à l'article 46, seules les six parts des agences de l'eau changent, cellule par cellule.
+
+## Ce qui reste ouvert
+
+- L'article de la loi de règlement de 2005 créant le rapport sur les opérateurs reste introuvable : la base ne porte que les articles 1 à 13 de cette loi.
+- Le texte même des dispositions modificatives du IX n'est pas dans la base, qui le remplace par une mention.
