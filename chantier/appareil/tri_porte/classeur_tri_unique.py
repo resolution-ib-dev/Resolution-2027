@@ -25,8 +25,8 @@ TRI = RACINE / 'referentiels/sort_prelevements_20261116.tsv'
 PASSAGE = RACINE / 'livrables/tri_prelevements/passage_tableau_20261116.tsv'
 SORTIE = RACINE / 'livrables/tri_prelevements/Tri des impôts.xlsx'
 # Liens publics (vérifiés le 20261124, réponse 200).
-URL_REFONTE = 'https://france-resolution.fr/onglets/calculs-refonte-fiscalite.html'
-URL_SYNTHESE = 'https://france-resolution.fr/donnees/Synth%C3%A8se%20des%20chiffrages.xlsx'
+URL_REFONTE = 'https://etatpartout.fr/onglets/calculs-refonte-fiscalite.html'
+URL_SYNTHESE = 'https://etatpartout.fr/donnees/Synth%C3%A8se%20des%20chiffrages.xlsx'
 URL_INSEE = 'https://www.insee.fr/fr/statistiques/8988845?sommaire=8988934'
 # Du brut Insee aux prélèvements du projet : tablette T4, relevée au tableau 3.217 de l'Insee (archivée le 20261020).
 TABLETTES = RACINE / 'archive/tri_20261020/livrables/tablettes/Tablettes_prelevements.xlsx'

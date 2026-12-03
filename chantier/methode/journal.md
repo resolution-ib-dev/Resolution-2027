@@ -6395,3 +6395,15 @@ renvoie plus que par une ligne — il ne porte plus la table.
 ## Ce qui reste ouvert
 
 - Les autres mentions de `france-resolution.fr`, au site (27 fichiers) et au dépôt de travail, non remplacées faute de consigne. Les adresses de courriel en font partie.
+
+## 20261203 — l'adresse etatpartout.fr est partout au site, sauf les courriels
+
+## Ce qui a changé au corpus
+
+- Au site : l'ancienne adresse est remplacée dans les quatorze graphiques (pages, images, PDF), les adresses de partage, le manifeste, le classeur du tri et le relais des lettres. Les courriels restent en `@france-resolution.fr`.
+- Ici : le générateur du classeur du tri et sa copie écrivent la nouvelle adresse ; la consigne aux règles est mise à jour.
+
+## Ce qui reste ouvert
+
+- `livrables/presentation_candidat/sankey.py` et les pièces datées citent encore l'ancienne adresse.
+- Si la variable `LETTRES_URL` est définie chez Vercel, elle prime sur l'adresse de base du relais des lettres : à vérifier dans les réglages.
