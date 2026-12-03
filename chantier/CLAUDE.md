@@ -456,6 +456,13 @@ matière qui se lisent sans outil (A-16, A-286).
 texte, et un PDF porte des octets nuls. Un livrable PDF se rend à l'auteure et se
 régénère depuis son markdown par le script qui l'a produit.
 
+**L'adresse publique du site est `etatpartout.fr`** (consigne de l'auteure,
+20261203). Elle s'écrit dans tout livrable et tout texte nouveau à la place de
+`france-resolution.fr`. Les lettres aux élus du site la portent. Les mentions
+anciennes — pages, images des graphiques, pieds de source, courriels — restent
+en l'état tant qu'une consigne ne les vise pas ; elles se recomptent sur les
+deux dépôts avant d'en parler.
+
 **La mise en ligne ne se fait pas depuis l'atelier** : Vercel y est injoignable
 (A-196). Elle passe par un dépôt de publication relié à Vercel, qui ne reçoit
 **que les pages rendues** — ni doctrine, ni référentiel, ni appareil (A-197).

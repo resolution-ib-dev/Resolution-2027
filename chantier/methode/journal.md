@@ -6384,3 +6384,14 @@ renvoie plus que par une ligne — il ne porte plus la table.
 
 - L'article de la loi de règlement de 2005 créant le rapport sur les opérateurs reste introuvable : la base ne porte que les articles 1 à 13 de cette loi.
 - Le texte même des dispositions modificatives du IX n'est pas dans la base, qui le remplace par une mention.
+
+## 20261203 — l'adresse du site devient etatpartout.fr
+
+## Ce qui a changé au corpus
+
+- Consigne de l'auteure : l'adresse publique du site est `etatpartout.fr`. Notée aux règles des deux dépôts et au registre.
+- Au site : les trois lettres aux élus écrivent la nouvelle adresse.
+
+## Ce qui reste ouvert
+
+- Les autres mentions de `france-resolution.fr`, au site (27 fichiers) et au dépôt de travail, non remplacées faute de consigne. Les adresses de courriel en font partie.
