@@ -458,10 +458,12 @@ régénère depuis son markdown par le script qui l'a produit.
 
 **L'adresse publique du site est `etatpartout.fr`** (consigne de l'auteure,
 20261203). Elle s'écrit dans tout livrable et tout texte nouveau à la place de
-`france-resolution.fr`. Les lettres aux élus du site la portent. Les mentions
-anciennes — pages, images des graphiques, pieds de source, courriels — restent
-en l'état tant qu'une consigne ne les vise pas ; elles se recomptent sur les
-deux dépôts avant d'en parler.
+`france-resolution.fr`. **Le site la porte partout depuis le 20261203**
+(Site-ETNP#167) : pages, pieds de source des graphiques et leurs images,
+adresses de partage, lettres, manifeste, classeur du tri. **Les adresses de
+courriel restent en `@france-resolution.fr`.** Au dépôt de travail, seules les
+pièces qui écrivent dans le site sont alignées ; les autres mentions anciennes
+se recomptent avant d'en parler.
 
 **La mise en ligne ne se fait pas depuis l'atelier** : Vercel y est injoignable
 (A-196). Elle passe par un dépôt de publication relié à Vercel, qui ne reçoit
