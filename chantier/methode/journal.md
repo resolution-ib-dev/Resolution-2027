@@ -6407,3 +6407,29 @@ renvoie plus que par une ligne — il ne porte plus la table.
 
 - `livrables/presentation_candidat/sankey.py` et les pièces datées citent encore l'ancienne adresse.
 - Si la variable `LETTRES_URL` est définie chez Vercel, elle prime sur l'adresse de base du relais des lettres : à vérifier dans les réglages.
+
+## 20261210 — la proposition constitutionnelle remise aux sénateurs entre au dépôt
+
+## Ce qui a changé au corpus
+
+- `archive/audition_senat_20261110/PPLC_garantie_des_droits_consentement_impot_20261110.docx` : la proposition de loi constitutionnelle « relative à la garantie des droits par la loi et au consentement à l'impôt », six articles, jointe au courriel du 10 novembre aux sénateurs de l'audition. Copie d'octets de la pièce jointe (SHA-256 `c48abe79…f0b48`) ; elle n'existait qu'en messagerie. Son texte est tiré à côté, en `.md`, par pandoc.
+- Trois propositions coexistent : la complète (`livrables/PPLC_consolidee_modificative.md`, 33 articles), celle-ci, et `livrables/PPLC_regle_dor_modificative.md` (5 articles, sans fusion des lois financières).
+
+## Ce qui reste ouvert
+
+- Rien sur cette pièce.
+
+## 20261210 — l'extrait de la révision limité à la règle d'or
+
+## Ce qui a changé au corpus
+
+- `livrables/PPLC_regle_dor_extrait.md` : proposition de loi constitutionnelle relative au retour à l'équilibre des comptes publics, cinq articles, tirée de la complète par `appareil/extrait_pplc_regle_dor.py`. Périmètre arrêté par l'auteure : articles liés à la règle d'or, boucliers fiscal et social compris, sans maquette de dépôt, exposé fait des phrases de la complète qui portent sur ces articles.
+- Trois ajustements d'exposé, déclarés au script. La coordination de l'article 48 vient de la version remise aux sénateurs ; celle de l'article 39 est replacée dans l'article d'unité.
+- Contrôles du script, 0 défaut : rangs d'alinéas et mots visés relevés sur `reference/Constitution_reference.html` ; modifications réappliquées et comparées à `PPLC_consolidee_substitution.md` (articles 40, 47 et 47-2 identiques, 34 et 39 identiques hors alinéas non retenus) ; aucune mention des lois de financement ne subsiste.
+- Les dix rédactions de l'annexe 1 de la note n° 1 se retrouvent à l'identique dans l'extrait (relevé du jour).
+- Au site : page, PDF et Word au bloc Règle d'or de Dossiers (Site-ETNP#209).
+
+## Ce qui reste ouvert
+
+- L'article 70 de la Constitution cite encore les lois de programmation des finances publiques ; la complète le règle en abrogeant le titre XI, que l'extrait ne reprend pas.
+- La série à venir, référendum d'initiative citoyenne compris.
