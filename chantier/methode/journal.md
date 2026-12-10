@@ -6407,3 +6407,15 @@ renvoie plus que par une ligne — il ne porte plus la table.
 
 - `livrables/presentation_candidat/sankey.py` et les pièces datées citent encore l'ancienne adresse.
 - Si la variable `LETTRES_URL` est définie chez Vercel, elle prime sur l'adresse de base du relais des lettres : à vérifier dans les réglages.
+
+## 20261210 — la proposition constitutionnelle remise aux sénateurs entre au dépôt
+
+## Ce qui a changé au corpus
+
+- `archive/audition_senat_20261110/PPLC_garantie_des_droits_consentement_impot_20261110.docx` : la proposition de loi constitutionnelle « relative à la garantie des droits par la loi et au consentement à l'impôt », six articles, jointe au courriel du 10 novembre aux sénateurs de l'audition. Copie d'octets de la pièce jointe (SHA-256 `c48abe79…f0b48`) ; elle n'existait qu'en messagerie. Son texte est tiré à côté, en `.md`, par pandoc.
+- Trois propositions coexistent : la complète (`livrables/PPLC_consolidee_modificative.md`, 33 articles), celle-ci, et `livrables/PPLC_regle_dor_modificative.md` (5 articles, sans fusion des lois financières).
+
+## Ce qui reste ouvert
+
+- Mise en ligne, voulue par l'auteure, des seuls articles de la complète liés à la règle d'or : périmètre de l'article 34 à arrêter.
+- Le communiqué du 10 décembre écrit « à l'équilibre en 5 ans » et un recours contre « une prévision imprudente » ; les propositions écrivent « au plus tard au terme de la législature » et un recours sur « la légalité d'une dépense publique ».

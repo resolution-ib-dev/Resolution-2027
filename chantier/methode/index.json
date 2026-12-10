@@ -11325,6 +11325,34 @@
    "famille": "méthode"
   },
   {
+   "role": "fichier:archive/audition_senat_20261110/PPLC_garantie_des_droits_consentement_impot_20261110",
+   "chemin": "archive/audition_senat_20261110/PPLC_garantie_des_droits_consentement_impot_20261110.docx",
+   "rang": "methode",
+   "coffre": true,
+   "produit_par": null,
+   "consomme_par": [],
+   "alias": [],
+   "restaurable": true,
+   "voie": "depot",
+   "chemin_coffre": "chantier/archive/audition_senat_20261110/PPLC_garantie_des_droits_consentement_impot_20261110.docx",
+   "releve": true,
+   "famille": "méthode"
+  },
+  {
+   "role": "fichier:archive/audition_senat_20261110/PPLC_garantie_des_droits_consentement_impot_20261110",
+   "chemin": "archive/audition_senat_20261110/PPLC_garantie_des_droits_consentement_impot_20261110.md",
+   "rang": "methode",
+   "coffre": true,
+   "produit_par": null,
+   "consomme_par": [],
+   "alias": [],
+   "restaurable": true,
+   "voie": "depot",
+   "chemin_coffre": "chantier/archive/audition_senat_20261110/PPLC_garantie_des_droits_consentement_impot_20261110.md",
+   "releve": true,
+   "famille": "méthode"
+  },
+  {
    "role": "fichier:archive/audition_senat_20261110/calcul/dette_stylisee",
    "chemin": "archive/audition_senat_20261110/calcul/dette_stylisee.py",
    "rang": "methode",
@@ -27416,6 +27444,8 @@
    "appareil/ventilation_vehicule.py",
    "appareil/versement.py",
    "archive/Input_gagnants_perdants_20260820_v1_brouillon.html",
+   "archive/audition_senat_20261110/PPLC_garantie_des_droits_consentement_impot_20261110.docx",
+   "archive/audition_senat_20261110/PPLC_garantie_des_droits_consentement_impot_20261110.md",
    "archive/audition_senat_20261110/calcul/dette_stylisee.py",
    "archive/audition_senat_20261110/calcul/insee_cnt_lecture.py",
    "archive/audition_senat_20261110/intervention.docx",
@@ -28727,9 +28757,9 @@
   }
  ],
  "comptes": {
-  "artefacts": 1864,
-  "au_coffre": 1803,
-  "au_depot": 1333,
+  "artefacts": 1866,
+  "au_coffre": 1805,
+  "au_depot": 1335,
   "derives": 294,
   "sources": 87,
   "non_restaurables": 16,
